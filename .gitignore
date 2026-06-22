@@ -1,0 +1,51 @@
+# Python 缓存文件
+
+**pycache**/
+*.py[cod]
+*.pyc
+*.so
+.Python
+
+# 虚拟环境
+
+.venv/
+env/
+venv/
+
+# 环境配置文件，包含 API Key，绝对不要提交
+
+.env
+
+# IDE 配置
+
+.vscode/
+.idea/
+
+# 日志文件
+
+*.log
+
+# 模型文件和大文件
+
+*.bin
+*.pt
+*.pth
+
+# Chroma 本地向量数据库，可以重新生成，不提交
+
+chroma_db/
+
+# 聊天历史和运行时文件
+
+chat_history/
+md5.text
+
+# 调试时复制出来的重复数据文件
+
+data/刑法.txt
+
+# 文档草稿，不提交到 GitHub
+
+doc/**/*.txt
+doc/**/*.md
+doc/**/*.markdown

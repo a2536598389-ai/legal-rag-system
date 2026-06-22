@@ -1,0 +1,34 @@
+[
+  {
+    "question": "关于正当防卫的条款是什么？",
+    "target_articles": ["第二十条"]
+  },
+  {
+    "question": "抢劫和盗窃有什么区别？",
+    "target_articles": ["第二百六十三条", "第二百六十四条"]
+  },
+  {
+    "question": "已满十四周岁不满十六周岁的人犯罪如何承担刑事责任？",
+    "target_articles": ["第十七条"]
+  },
+  {
+    "question": "交通肇事罪会怎么处罚？",
+    "target_articles": ["第一百三十三条"]
+  },
+  {
+    "question": "故意伤害他人身体对应刑法哪一条？",
+    "target_articles": ["第二百三十四条"]
+  },
+  {
+    "question": "诈骗公私财物数额较大的量刑标准是什么？",
+    "target_articles": ["第二百六十六条"]
+  },
+  {
+    "question": "不可抗力导致损害是否构成犯罪？",
+    "target_articles": ["第十六条"]
+  },
+  {
+    "question": "国家工作人员挪用公款归个人使用如何定罪？",
+    "target_articles": ["第三百八十四条"]
+  }
+]
